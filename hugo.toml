@@ -1,13 +1,73 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
-title = 'Group One'
+title = 'AI Innovation Lab K-12'
 theme = 'papermod'
+
+[pagination]
+  pagerSize = 6
+
+# Four aggregation schemes: tags and authors (taxonomies), plus the main and footer menus below.
+[taxonomies]
+  tag = 'tags'
+  author = 'authors'
+
+[params]
+  description = 'An innovative educational platform that uses artificial intelligence to encourage creativity, strengthen critical thinking, and support independent learning.'
+  mainSections = ['research']
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = false
+  disableSpecial1stPost = true
+  # Where the contact form and "Request a quote" buttons send messages. Replace with a real address.
+  purchaseEmail = 'hello@aiinnovationlab.example'
+
+[params.footer]
+  text = 'AI Innovation Lab K-12 is a product concept created for an ICT 302 class project at the University of Kentucky.'
+
 [menus]
   [[menus.main]]
     name = 'Home'
     pageRef = '/'
     weight = 10
   [[menus.main]]
+    name = 'How It Works'
+    pageRef = '/how-it-works'
+    weight = 20
+  [[menus.main]]
+    name = 'For Educators'
+    pageRef = '/educators'
+    weight = 30
+  [[menus.main]]
+    name = 'Research & Resources'
+    pageRef = '/research'
+    weight = 40
+  [[menus.main]]
+    name = 'Articles'
+    pageRef = '/posts'
+    weight = 45
+  [[menus.main]]
+    name = 'Get Started'
+    pageRef = '/get-started'
+    weight = 50
+
+  [[menus.footer]]
+    name = 'Pricing'
+    pageRef = '/get-started/pricing'
+    weight = 10
+  [[menus.footer]]
+    name = 'Contact'
+    pageRef = '/get-started/contact'
+    weight = 20
+  [[menus.footer]]
     name = 'Tags'
     pageRef = '/tags'
-    weight = 20
+    weight = 30
+  [[menus.footer]]
+    name = 'Authors'
+    pageRef = '/authors'
+    weight = 40
+
+[markup.goldmark.renderer]
+  unsafe = true
