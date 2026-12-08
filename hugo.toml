@@ -5,7 +5,7 @@ title = 'AI Innovation Lab K-12'
 theme = 'papermod'
 
 [pagination]
-  pagerSize = 6
+  pagerSize = 20
 
 # Four aggregation schemes: tags and authors (taxonomies), plus the main and footer menus below.
 [taxonomies]
